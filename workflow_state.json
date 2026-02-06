@@ -1,0 +1,30 @@
+{
+  "workflow_name": "FitStart - Beginner Gym Companion",
+  "workflow_type": "single_agent_with_knowledge_base",
+  "created_at": "2026-02-06T00:00:00Z",
+  "agents": [
+    {
+      "node_id": "fitness_guide_agent",
+      "agent_id": "69858432e17e33c11eed198b",
+      "agent_name": "Fitness Guide Agent",
+      "agent_type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "69858423de7de278e55d283f",
+      "rag_name": "fitnesscontentkbc7bl",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.5,
+      "top_p": 0.95
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69858423de7de278e55d283f",
+      "rag_name": "fitnesscontentkbc7bl",
+      "name": "fitness_content_kb",
+      "description": "Knowledge base containing comprehensive beginner-friendly fitness content including workout techniques, exercise form, nutrition basics, gym safety protocols, and equipment usage guidance"
+    }
+  ],
+  "total_agents": 1,
+  "total_knowledge_bases": 1
+}
